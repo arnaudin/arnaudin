@@ -1,6 +1,6 @@
 ### Hi, I'm Ryan
 
-Product designer and aerospace engineer in Austin, TX. I make small tools for designers, mostly Figma plugins that generate vector art you can still edit by hand.
+Product designer and aerospace engineer in Austin, TX. Here, I make small tools for designers, mostly Figma plugins that generate vector art you can still edit by hand.
 
 #### Figma plugins
 
@@ -18,9 +18,9 @@ Product designer and aerospace engineer in Austin, TX. I make small tools for de
 #### Other things I've built
 
 - [band-cloud](https://github.com/arnaudin/band-cloud): every band I've seen live, as a word cloud
-- [Islamic-Geometry](https://github.com/arnaudin/Islamic-Geometry): Islamic star patterns drawn with Hankin's method, exported as SVG
-- [pocketcast-faves](https://github.com/arnaudin/pocketcast-faves): downloads my starred Pocket Casts episodes
 - [breathe](https://github.com/arnaudin/breathe), [tea-timer](https://github.com/arnaudin/tea-timer) and [weekly-countdown](https://github.com/arnaudin/weekly-countdown): quiet single-file timers
 - [fusion360-airfoil-generator](https://github.com/arnaudin/fusion360-airfoil-generator): NACA airfoil sketches in Fusion 360
+- [Islamic-Geometry](https://github.com/arnaudin/Islamic-Geometry): Islamic star patterns drawn with Hankin's method, exported as SVG
+- [pocketcast-faves](https://github.com/arnaudin/pocketcast-faves): downloads my starred Pocket Casts episodes
 
 More of my work is at [ryanarnaudin.com](https://ryanarnaudin.com).
